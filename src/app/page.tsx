@@ -447,7 +447,7 @@ export default function Home() {
                   <span className="font-semibold text-white text-sm">GCash</span>
                 </div>
                 <p className="text-gray-400 text-sm mb-1">Send payment to:</p>
-                <p className="text-white font-mono text-sm">0917-XXX-XXXX</p>
+                <p className="text-white font-mono text-sm">0917-443-4332</p>
                 <p className="text-gray-500 text-xs mt-2">
                   After payment, send screenshot via email. We'll send access within 24 hours.
                 </p>
